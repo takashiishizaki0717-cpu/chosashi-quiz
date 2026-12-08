@@ -1,6 +1,6 @@
 // オフラインで動かすための仕組み（通常は編集不要）
 // アプリ本体を直したときは、下の数字を1つ上げるとスマホ側が確実に更新されます
-const CACHE = "chosashi-quiz-v2";
+const CACHE = "chosashi-quiz-v3";
 const SHELL = ["./", "index.html", "manifest.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
